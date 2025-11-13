@@ -1,5 +1,4 @@
 #include <iostream>
-using namespace std;
 
 // use exponentiation with square root
 // fit every product of 64bit * 64 bit multiplication into 128bit number, then modulo and cast back into 64bit number
@@ -46,10 +45,10 @@ int main(){
 	unsigned long long bcombinedkey = modexp(bsecretkey, apublickey, prime); 
 
 	// both parties should arrive at the shared secret number
-	cout << "Prime root : " << proot << "\nPrime number: " << prime << endl;
-	cout << "Alice's secret key: " << asecretkey << "\nBob's secret key: " << bsecretkey << endl;
-	cout << "Alice's public key: " << apublickey << "\nBob's public key: " << bpublickey << endl;
-	cout << "Alice's combined key: " << acombinedkey << "\nBob's combined key: " << bcombinedkey << endl;
+	std::cout << "Prime root : " << proot << "\nPrime number: " << prime << std::endl;
+	std::cout << "Alice's secret key: " << asecretkey << "\nBob's secret key: " << bsecretkey << std::endl;
+	std::cout << "Alice's public key: " << apublickey << "\nBob's public key: " << bpublickey << std::endl;
+	std::cout << "Alice's combined key: " << acombinedkey << "\nBob's combined key: " << bcombinedkey << std::endl;
 
 	// now alice and bob share the same secret combined key and can proceed to symmetric encryption
 
